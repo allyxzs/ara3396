@@ -1,0 +1,10 @@
+name: ara3396
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Fractals Pattern Finder — spots the pattern in fractal branches from three values and predicts a later term (ARA 3396, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3396:
+    main: src/main.cr
